@@ -1,0 +1,6 @@
+{
+  "name": "FolioMark — Ultimate Markdown Engine",
+  "description": "A production-grade Markdown rendering engine and studio workbench with 500+ working capabilities across parsing, typography, 100+ language code highlighting, KaTeX math, Mermaid & SVG charts, tables, security, accessibility, internationalization, themes, plugins, and automated testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
